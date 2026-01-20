@@ -1,0 +1,21 @@
+{
+  "name": "light-for-php",
+  "displayName": "light-for-php",
+  "description": "",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.108.1"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "marcusdevcode",
+        "uiTheme": "vs",
+        "path": "./themes/marcusdevcode-color-theme.json"
+      }
+    ]
+  }
+}
